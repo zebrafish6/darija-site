@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "Darija - arabe marocain",
+  "short_name": "Darija",
+  "description": "Apprends le darija marocain.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F6F4F0",
+  "theme_color": "#A8502C",
+  "icons": [
+    {
+      "src": "icons/darija-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/darija-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
